@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Keepit — Home Maintenance &amp; Receipt Warranty Tracker for iPhone &amp; iPad</title>
-<meta name="description" content="Keepit tracks your receipts, return windows, warranty expiry dates and home maintenance tasks on iPhone and iPad — and reminds you before each deadline. Everything stays in your own iCloud. Free to start.">
+<meta name="description" content="Keepit tracks your receipts, return windows, warranty expiry dates and home maintenance tasks on iPhone and iPad — and reminds you before each deadline. Mark business receipts and export a year as one PDF for your accountant. Everything stays in your own iCloud.">
 <link rel="canonical" href="https://keepitapp.ca/">
 
 <meta name="apple-itunes-app" content="app-id=6780991390">
@@ -42,7 +42,7 @@
       "url": "https://apps.apple.com/app/id6780991390",
       "downloadUrl": "https://apps.apple.com/app/id6780991390",
       "image": "https://keepitapp.ca/assets/img/icon-512.png",
-      "description": "Keepit tracks receipts, return windows, warranty expiry dates and recurring home maintenance tasks on iPhone and iPad, with reminders before every deadline. All data is stored in the user's own iCloud account.",
+      "description": "Keepit tracks receipts, return windows, warranty expiry dates and recurring home maintenance tasks on iPhone and iPad, with reminders before every deadline. Business receipts can be exported by year as one PDF with sales tax and totals. All data is stored in the user's own iCloud account.",
       "offers": [
         { "@type": "Offer", "price": "0", "priceCurrency": "CAD", "name": "Free" },
         { "@type": "Offer", "price": "4.99", "priceCurrency": "CAD", "name": "Keepit Pro (one-time)" }
@@ -74,7 +74,12 @@
         {
           "@type": "Question",
           "name": "Does Keepit read my receipts automatically?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Photograph a receipt and Keepit uses on-device text recognition to pull out the store name, date and total. The scanning happens entirely on your device - no image is ever uploaded." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Photograph a receipt and Keepit uses on-device text recognition to pull out the store name, date, total and, on business receipts, the sales tax. The scanning happens entirely on your device - no image is ever uploaded. You can always correct anything it gets wrong." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use Keepit for business receipts at tax time?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Mark a receipt as Business, record its sales tax, and use Tax export to make one PDF of a year's business receipts with totals, sales tax and the receipt photos. It is included in the free version, within the 5-receipt limit. Keepit organizes your receipts; it does not give tax advice, and you may still need to keep the paper originals." }
         },
         {
           "@type": "Question",
@@ -152,7 +157,7 @@
           <div class="ico" aria-hidden="true">🧾</div>
           <h3>Receipts that read themselves</h3>
           <p>Photograph a receipt and Keepit pulls out the store, date and total
-             automatically using on-device text recognition. No typing, no upload.</p>
+             automatically using on-device text recognition, without uploading anything.</p>
         </div>
         <div class="feature">
           <div class="ico" aria-hidden="true">⏳</div>
@@ -165,6 +170,19 @@
           <h3>Warranty expiry</h3>
           <p>Track a one-year or five-year warranty alongside the receipt that
              proves it. When something breaks, the proof of purchase is right there.</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">💼</div>
+          <h3>Business receipts and sales tax</h3>
+          <p>Mark a receipt Personal or Business, record the sales tax on business
+             ones, and filter the list by either, or by year.</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📄</div>
+          <h3>Tax export</h3>
+          <p>One PDF of a year's business receipts, with totals, sales tax and the
+             receipt photos, ready for your accountant.
+             <a href="support/#tax">How it works</a></p>
         </div>
         <div class="feature">
           <div class="ico" aria-hidden="true">🔁</div>
@@ -225,6 +243,21 @@
                alt="Rescanning the photo attached to a saved receipt.">
           <figcaption>Rescan or replace a photo anytime</figcaption>
         </figure>
+        <figure class="shot">
+          <img src="assets/img/07-business-receipts.webp" width="900" height="1957" loading="lazy"
+               alt="Receipt list filtered to Business receipts, grouped by year.">
+          <figcaption>Business receipts, by year</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/img/08-business-sales-tax.webp" width="900" height="1957" loading="lazy"
+               alt="Editing a receipt marked Business, with a sales tax amount under the price.">
+          <figcaption>Record the sales tax</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/img/09-tax-export.webp" width="900" height="1957" loading="lazy"
+               alt="Tax export screen showing three business receipts in 2026 and a Create PDF button.">
+          <figcaption>One PDF for your accountant</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -272,6 +305,7 @@
             <li>Up to 5 home tasks</li>
             <li>Automatic receipt scanning</li>
             <li>Return &amp; warranty reminders</li>
+            <li>Business receipts &amp; tax export</li>
             <li>iCloud backup and sync</li>
           </ul>
         </div>
@@ -329,9 +363,18 @@
         <details>
           <summary>Does Keepit read my receipts automatically?</summary>
           <div class="body"><p>Yes. Photograph a receipt and Keepit uses on-device
-            text recognition to pull out the store name, date and total. The scanning
-            happens entirely on your device — no image is ever uploaded. You can
-            always correct anything it gets wrong.</p></div>
+            text recognition to pull out the store name, date, total and, on business
+            receipts, the sales tax. The scanning happens entirely on your device — no
+            image is ever uploaded. You can always correct anything it gets wrong.</p></div>
+        </details>
+
+        <details>
+          <summary>Can I use Keepit for business receipts at tax time?</summary>
+          <div class="body"><p>Yes. Mark a receipt as Business, record its sales tax, and
+            use Tax export to make one PDF of a year's business receipts with totals,
+            sales tax and the receipt photos. It is included in the free version, within
+            the 5-receipt limit. Keepit organizes your receipts; it does not give tax
+            advice, and you may still need to keep the paper originals.</p></div>
         </details>
 
         <details>
